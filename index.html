@@ -1,0 +1,224 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head> -->
+<!-- <body style="padding: 100px;"> -->
+    
+<!-- <p id = "p1">lorem, ipusm.</p> -->
+<!-- <button>Click me   </button> -->
+
+<!-- <input type="text" name="" id="">
+
+<textarea name="" id=""></textarea>
+<p>10/10</p> -->
+
+<!-- <button><</button>
+<img src="img1.jpg" alt="" style="height: 200ox; width: 200px;">
+<button>></button>
+
+
+ <script >
+    let images= ["img1.jpg","img2.jpg","img3.jpg"]
+
+let btns = document.querySelectorAll("button")
+    let index = 0
+    let img = document.querySelector("img")
+btns[0].addEventListener("click",()=>{
+if(index==0){
+    index = images.length-1  
+}  
+else{  
+      index--
+}
+
+img.src = images[index]
+    } )
+
+    btns[1].addEventListener("click",()=>{
+if(index==images.length-1){
+    index = 0
+}
+else{
+    index++
+}
+img.src = images[index]
+
+    } ) -->
+
+   
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- //let para = document.queryselector("p")
+
+        // let para = document.getElementById("p") // ye hume document me se pehla p element ko select krke dega
+        // console.log(para);
+
+        //queryselector , getElement
+        //tagname , classname , id 
+
+        // let para = documents.querySelector(".p1") // ye hume document me se pehla p element ko select krke dega
+        // console.log(para);
+
+        // event listener,event object, nodelist , html collection.
+
+        // click , type , mouse hover  , mouse
+
+// let btn = document.querySelector("button")
+
+// btn,addEventListener("mouseover",()=>{
+//     console.log("mouse is hovered");
+// })
+
+// btn.addEventListener("mouseleave",()=>{
+//     console.log("mouse is leave");
+// })
+
+// let isBtnClicked = false
+// btn.addEventListener("click",()=>{
+// //     console.log("hello world");
+
+// if(!isBtnClicked){
+//     btn.textContent = "Clicked"
+//     isBtnClicked = true
+   
+// }
+// else{
+//     btn.textContent = "Click me"
+//     isBtnClicked = false
+// }
+
+//  } )
+
+// let input = document.querySelector("input")
+// input.addEventListener("input",(e)=>{
+//     console.log(e);
+
+// })
+// let textarea = document.querySelector("textarea")
+// let p = document.querySelector("p")
+// textarea.addEventListener("input",(e)=>{
+//     if(e.target.value.length > 10){
+//         textarea.readOnly = true
+//     }
+//     p.textContent = `${e.target.value.length}/10`
+
+
+// })
+
+// 
+
+    </script>
+</body>
+</html> -->
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul>
+        <li class="li">1</li>
+        <li class="li">2</li>
+        <li class="li">3</li>
+        <li class="li">4</li>
+        <li class="li">5</li>
+    </ul>
+    
+
+    <script>
+        let ul = document.querySelector("ul")
+        ul.addEventListener("click",(e)=>{
+            
+                console.log(e.target.textContent);
+        })
+</body> -->
+<!-- </html> -->
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button>click to see new user</button>
+
+
+<p></p>
+<p></p>
+<p></p>
+<p></p>
+
+
+<script>
+
+let btn=document.querySelector("button")
+
+let paras=document.querySelectorAll("p")
+
+btn.addEventListener("click",getUser)
+
+function getUser(){
+
+fetch( 'https://randomuser.me/api/',)//promise-pending, fulfill,reject
+.then((data)=>{
+   // console.log(data);
+   
+   return data.json()
+    })
+.then((data)=>{
+   console.log(data.results[0]);
+   let userIndo=data.results[0]
+   img.scr= userIndo.picture.medium
+
+   paras[0].textContent=` ${userIndo.name.first} ${userIndo.name.last} ${userIndo.name.last}`
+   paras[1].textContent= `$(userIndo.gender)`
+   
+
+
+
+ })
+
+.catch((e)=>{
+   console.log(e);
+
+  })
+
+
+}
+
+
+
+</script>
+
+
+</body>
+</html>
+
+
